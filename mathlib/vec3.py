@@ -8,10 +8,11 @@
 class Vec3:
     __slots__ = ("x", "y", "z")
 
+    #0.0 is the default values. You can pass different values by doing vec(1, 2, 3) for example
     def __init__(self, x=0.0, y=0.0, z=0.0):
-        # No arguments should give the zero vector (0, 0, 0).
-        # Store the components in self.x, self.y and self.z.
-        raise NotImplementedError
+        self.x = x
+        self.y = y
+        self.z = z
 
     def __repr__(self):
         return f"Vec3({self.x}, {self.y}, {self.z})"
